@@ -44,7 +44,7 @@ export default function Home() {
   used.push(...globalEcon.map((a) => a.id));
 
   // Featured pull quote — pick a strong article
-  const featureQuote = geopolitics[0] || sorted[3];
+  const featureQuote = sorted.find(a => a.id === 34) || geopolitics[0] || sorted[3];
 
   // Remaining articles not yet shown
   const remaining = sorted.filter((a) => !used.includes(a.id));

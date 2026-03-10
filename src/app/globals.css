@@ -124,6 +124,146 @@ html {
   color: #92400e;
 }
 
+/* === Enrichment Components === */
+
+/* Comparison Box */
+.article-content .comparison-box {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  margin: 2.5rem 0;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  border: 1px solid #e5e5e5;
+}
+.article-content .comparison-box .compare-side {
+  padding: 1.5rem;
+}
+.article-content .comparison-box .compare-before {
+  background: #fef2f2;
+  border-left: 1px solid #e5e5e5;
+}
+.article-content .comparison-box .compare-after {
+  background: #f0fdf4;
+}
+.article-content .comparison-box .compare-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.75rem;
+  display: block;
+}
+.article-content .comparison-box .compare-before .compare-label {
+  color: #991b1b;
+}
+.article-content .comparison-box .compare-after .compare-label {
+  color: #166534;
+}
+.article-content .comparison-box p {
+  font-size: 0.95rem;
+  color: #333;
+  line-height: 1.9;
+  margin: 0;
+}
+@media (max-width: 640px) {
+  .article-content .comparison-box {
+    grid-template-columns: 1fr;
+  }
+  .article-content .comparison-box .compare-before {
+    border-left: none;
+    border-bottom: 1px solid #e5e5e5;
+  }
+}
+
+/* Timeline Strip */
+.article-content .timeline-strip {
+  margin: 2.5rem 0;
+  padding: 0;
+  list-style: none;
+  position: relative;
+  border-right: 3px solid #d97706;
+  padding-right: 1.5rem;
+}
+.article-content .timeline-strip li {
+  position: relative;
+  padding-bottom: 1.25rem;
+  padding-right: 0.5rem;
+}
+.article-content .timeline-strip li:last-child {
+  padding-bottom: 0;
+}
+.article-content .timeline-strip li::before {
+  content: "";
+  position: absolute;
+  right: -1.85rem;
+  top: 0.5rem;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #d97706;
+  border: 2px solid #fff;
+  box-shadow: 0 0 0 2px #d97706;
+}
+.article-content .timeline-strip .timeline-date {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #92400e;
+  display: block;
+  margin-bottom: 0.15rem;
+}
+.article-content .timeline-strip .timeline-text {
+  font-size: 0.95rem;
+  color: #444;
+  line-height: 1.8;
+}
+
+/* Definition Box */
+.article-content .definition-box {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.5rem;
+  padding: 1.25rem 1.5rem;
+  margin: 2rem 0;
+}
+.article-content .definition-box .def-term {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.35rem;
+  display: block;
+}
+.article-content .definition-box p {
+  font-size: 0.95rem;
+  color: #475569;
+  line-height: 1.9;
+  margin: 0;
+}
+
+/* Source Attribution Strip */
+.article-content .source-strip {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #f9fafb;
+  border-top: 1px solid #e5e7eb;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 0.6rem 1rem;
+  margin: 1.5rem 0;
+  font-size: 0.8rem;
+  color: #6b7280;
+  line-height: 1.6;
+}
+.article-content .source-strip::before {
+  content: "المصدر";
+  font-weight: 700;
+  color: #9ca3af;
+  font-size: 0.7rem;
+  white-space: nowrap;
+}
+
 /* Line clamp */
 .line-clamp-2 {
   display: -webkit-box;
